@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.2",
+    "@vercel/speed-insights": "^2.1.1",
     "lz-string": "^1.5.0",
     "mupdf": "^1.28.0",
     "react": "^19.2.7",
